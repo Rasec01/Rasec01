@@ -18,6 +18,7 @@ The thesis code is private until the defence.
 
 | Repository | What it does |
 |---|---|
+| [ai-financial-due-diligence](https://github.com/Rasec01/ai-financial-due-diligence) | Reads 10-K filings and extracts the statements, covenants, MD&A claims and accounting red flags, every number cited to its exact place in the filing; verified against 566 hand-checked values (0 wrong) and with 97% of planted LLM hallucinations caught |
 | [Quant-research-framework](https://github.com/Rasec01/Quant-research-framework) | Fama-French five-factor research: factor-tilt portfolios tested walk-forward against the market, with transaction costs |
 | [portfolio-optimizer](https://github.com/Rasec01/portfolio-optimizer) | Wealth-management workflow from client suitability to investment policy, goal-based allocation (Black-Litterman, CVaR), retirement Monte Carlo with taxes, withdrawal strategies and multi-currency portfolios, rebalancing and client report; plus the original mean-variance optimiser |
 | [Market-prediction-system](https://github.com/Rasec01/Market-prediction-system) | Random-forest forecasts of five-day returns, tested walk-forward with an embargo and transaction costs |
