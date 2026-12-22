@@ -18,6 +18,7 @@ The thesis code is private until the defence.
 
 | Repository | What it does |
 |---|---|
+| [corporate-valuation-ma-intelligence](https://github.com/Rasec01/corporate-valuation-ma-intelligence) | Values Activision Blizzard as of the last trading day before Microsoft's offer, from public filings only (cited three-statement forecast, DCF, multiples), then the deal from Microsoft's side; reproduces the banker's DCF range within 1% and Microsoft's reported pro forma EPS exactly. [Investment memo](https://github.com/Rasec01/corporate-valuation-ma-intelligence/blob/main/docs/MEMO.md) |
 | [ai-financial-due-diligence](https://github.com/Rasec01/ai-financial-due-diligence) | Reads 10-K filings and extracts the statements, covenants, MD&A claims and accounting red flags, every number cited to its exact place in the filing; verified against 566 hand-checked values (0 wrong) and with 97% of planted LLM hallucinations caught |
 | [Quant-research-framework](https://github.com/Rasec01/Quant-research-framework) | Fama-French five-factor research: factor-tilt portfolios tested walk-forward against the market, with transaction costs |
 | [portfolio-optimizer](https://github.com/Rasec01/portfolio-optimizer) | Wealth-management workflow from client suitability to investment policy, goal-based allocation (Black-Litterman, CVaR), retirement Monte Carlo with taxes, withdrawal strategies and multi-currency portfolios, rebalancing and client report; plus the original mean-variance optimiser |
